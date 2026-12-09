@@ -37,19 +37,19 @@ This inspired me to develop Korean Slope Atlas — a centralised, English-langua
 
 A centralised overview of ski resorts, operational statuses and slope availability.
 
-![Resort Overview](images/resort-overview.png)
+![Resort Overview](resort-overview.png)
 
 ### 2. Interactive Resort Map
 
 A geographical representation of ski resorts across South Korea, helping travellers identify suitable destinations.
 
-![Interactive Resort Map](images/resort-map.png)
+![Interactive Resort Map](resort-map.png)
 
 ### 3. Slope Details and Booking
 
 Detailed slope information alongside convenient access to lift pass bookings and equipment rentals.
 
-![Slope Details](images/slope-details.png)
+![Slope Details](slope-details.png)
 
 ## ⚙️ Development Approach
 
