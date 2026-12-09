@@ -80,8 +80,3 @@ Business Analytics Undergraduate
 National University of Singapore (NUS)
 
 [GitHub Profile](https://github.com/kadennnnnnn)
-
-## Author
-
-**Kaden Tan**  
-Business Analytics Undergraduate | National University of Singapore
